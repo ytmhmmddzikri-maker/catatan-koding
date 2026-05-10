@@ -1,7 +1,7 @@
 # 📝 Pendalaman CSS - [10/05/2026]
 
 ## 💡 Konsep Penting: Pseudo-class `:root`
-`:root` adalah selector CSS yang merepresentasikan element `<html>`, dengan *specificity* lebih tinggi dibanding selector `html` biasa.
+`:root` adalah selector CSS yang merepresentasikan element `<html>`, dengan "specificity" lebih tinggi dibanding selector `html` biasa.
 
 **Kenapa Pakai Ini?**
 1. Lebih mudah ganti tema warna.
